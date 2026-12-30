@@ -1,80 +1,63 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<div align="center">
 
-###
+<img src="./assets/hero.svg" width="100%" alt="Shlok Shah: AI and agentic AI builder">
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/shlokshahh/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://discord.com/users/1507611880401801286" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/_.shlo.k/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-</div>
-
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=shlokstack.shlokstack&"  />
-</div>
-
-###
-
-<h1 align="center">Hi 👋, I'm Shlok Shah</h1>
-
-
-###
-
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">
-🎓 Computer Science Student at PDEU, Gandhinagar <br><br>
-🤖 Exploring AI, Machine Learning & Agentic AI <br>
-🚀 GSSoC 2026 Contributor (AI/Agents Track) <br>
-🌱 Learning LangChain, FastAPI, AWS & Full-Stack Development <br>
-💻 Building projects with Python, Streamlit, React and AI <br>
-⚡ Passionate about Open Source and Hackathons
+<p>
+<a href="https://www.linkedin.com/in/shlokshahh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://discord.com/users/1507611880401801286"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://www.instagram.com/_.shlo.k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
+</div>
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+```yaml
+# shift-log.yml
+who:        Computer Science student at PDEU, Gandhinagar
+building:   AI, machine learning and agentic AI projects
+learning:   [LangChain, FastAPI, AWS, full-stack development]
+open_source: GSSoC 2026 contributor, AI/Agents track
+fuel:       hackathons
+```
 
-###
+<h2 align="center">🚀 Things I've built</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,react,nodejs,fastapi,mysql,mongodb,git,github,aws,vscode&perline=6" />
+<a href="https://github.com/shlokstack/fixed-by-dawn"><img src="./assets/fixed-by-dawn.svg" width="49%" alt="Fixed by Dawn"></a>
+<a href="https://github.com/shlokstack/krikbuzz-live"><img src="./assets/krikbuzz.svg" width="49%" alt="Krikbuzz Live"></a>
+<a href="https://github.com/shlokstack/scopeproof-briefready"><img src="./assets/briefready.svg" width="49%" alt="BriefReady"></a>
+<a href="https://github.com/shlokstack/WinterShield-AWS-Winterhacks"><img src="./assets/wintershield.svg" width="49%" alt="WinterShield"></a>
+<a href="https://github.com/shlokstack/PayPause"><img src="./assets/paypause.svg" width="49%" alt="PayPause"></a>
+<a href="https://github.com/shlokstack/ResumeSense-AI"><img src="./assets/ai-lab.svg" width="49%" alt="ResumeSense AI"></a>
 </div>
 
-###
+<p align="center">
+<b>Try them live:</b>
+<a href="https://krikbuzz-live-73dl.onrender.com">Krikbuzz Live</a> ·
+<a href="https://scopeproof-briefready.vercel.app">BriefReady</a> ·
+<a href="https://wintershield-aws-winterhacks-xvs48z.amplify.app/">WinterShield</a>
+</p>
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+<h2 align="center">🧰 Toolbox</h2>
 
-###
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,vite,tailwind,nodejs,express,fastapi,mysql,mongodb,postgres,aws,git,github,vscode&perline=9" alt="Python, C++, JavaScript, TypeScript, React, Vite, Tailwind, Node.js, Express, FastAPI, MySQL, MongoDB, Postgres, AWS, Git, GitHub, VS Code">
+</p>
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=shlokstack&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+<h2 align="center">📈 Signals</h2>
 
-###
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=shlokstack&theme=tokyonight&hide_border=true" height="180" alt="GitHub streak">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shlokstack&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Most used languages">
+</p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shlokstack/shlokstack/snake-output/snake.svg" alt="Snake animation" />
-</div>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shlokstack/shlokstack/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/shlokstack/shlokstack/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
+</p>
 
-###
-
-<h3 align="left">📊 GitHub Stats</h3>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shlokstack&show_icons=true&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlokstack&layout=compact&theme=tokyonight" height="180"/>
-</div>
-
-
-
+<p align="center">
+<i>Got an idea or a hackathon team with a free seat? Say hi before sunrise.</i><br><br>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=shlokstack.shlokstack" alt="Profile views">
+</p>

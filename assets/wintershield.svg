@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="WinterShield: Fog alerts, crop advisories, air quality and cold-weather help on one live map.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.edge{stroke-dasharray:180 1520;animation:run 7s linear infinite}.dot{animation:p 2s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-1700}}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="594" height="264" rx="16" fill="#0f1428" stroke="#2a325c" stroke-width="2"/>
+<rect class="edge" x="3" y="3" width="594" height="264" rx="16" fill="none" stroke="#67e8f9" stroke-width="3"/>
+<circle class="dot" cx="40" cy="40" r="6" fill="#67e8f9"/>
+<text x="56" y="46" font-size="16" letter-spacing="3" fill="#67e8f9">HACKATHON · AWS</text>
+<text x="34" y="90" font-size="34" font-weight="700" fill="#fff">WinterShield</text>
+<text x="34" y="128" font-size="21" fill="#c6cde8">Fog alerts, crop advisories, air</text><text x="34" y="158" font-size="21" fill="#c6cde8">quality and cold-weather help</text><text x="34" y="188" font-size="21" fill="#c6cde8">on one live map.</text>
+<text x="34" y="240" font-size="17" fill="#8d97bd" style="font-family:'Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace">React · Vite · Tailwind · Leaflet · AWS</text>
+</svg>

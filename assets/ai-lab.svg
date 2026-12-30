@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="ResumeSense + friends: Resume analysis, code review and interview prep, powered by LLMs. See CodeReview-AI, InterviewHelp-AI.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.edge{stroke-dasharray:180 1520;animation:run 7s linear infinite}.dot{animation:p 2s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-1700}}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="594" height="264" rx="16" fill="#0f1428" stroke="#2a325c" stroke-width="2"/>
+<rect class="edge" x="3" y="3" width="594" height="264" rx="16" fill="none" stroke="#c084fc" stroke-width="3"/>
+<circle class="dot" cx="40" cy="40" r="6" fill="#c084fc"/>
+<text x="56" y="46" font-size="16" letter-spacing="3" fill="#c084fc">AI LAB</text>
+<text x="34" y="90" font-size="34" font-weight="700" fill="#fff">ResumeSense + friends</text>
+<text x="34" y="128" font-size="21" fill="#c6cde8">Resume analysis, code review and</text><text x="34" y="158" font-size="21" fill="#c6cde8">interview prep, powered by LLMs.</text><text x="34" y="188" font-size="21" fill="#c6cde8">See CodeReview-AI, InterviewHelp-AI.</text>
+<text x="34" y="240" font-size="17" fill="#8d97bd" style="font-family:'Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace">Python · Streamlit · LangChain · Groq</text>
+</svg>

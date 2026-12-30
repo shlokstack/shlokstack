@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="Krikbuzz Live: Real-time cricket match centre: ball-by-ball scores, predictions, fan chat and AI commentary.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.edge{stroke-dasharray:180 1520;animation:run 7s linear infinite}.dot{animation:p 2s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-1700}}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="594" height="264" rx="16" fill="#0f1428" stroke="#2a325c" stroke-width="2"/>
+<rect class="edge" x="3" y="3" width="594" height="264" rx="16" fill="none" stroke="#4ade80" stroke-width="3"/>
+<circle class="dot" cx="40" cy="40" r="6" fill="#4ade80"/>
+<text x="56" y="46" font-size="16" letter-spacing="3" fill="#4ade80">LIVE APP</text>
+<text x="34" y="90" font-size="34" font-weight="700" fill="#fff">Krikbuzz Live</text>
+<text x="34" y="128" font-size="21" fill="#c6cde8">Real-time cricket match centre:</text><text x="34" y="158" font-size="21" fill="#c6cde8">ball-by-ball scores, predictions,</text><text x="34" y="188" font-size="21" fill="#c6cde8">fan chat and AI commentary.</text>
+<text x="34" y="240" font-size="17" fill="#8d97bd" style="font-family:'Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace">Node · Express · WebSockets · Postgres</text>
+</svg>
